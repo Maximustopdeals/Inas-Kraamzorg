@@ -1,6 +1,5 @@
-import Image from "next/image";
 import type { Metadata } from "next";
-import { site, verzekeraars, werkgebied } from "@/lib/site";
+import { site, verzekeraars } from "@/lib/site";
 import Reveal from "@/components/reveal";
 import Faq, { FaqJsonLd } from "@/components/faq";
 import { CtaBanner, Eyebrow, PageHero } from "@/components/ui";
