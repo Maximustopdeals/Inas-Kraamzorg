@@ -54,7 +54,7 @@ export default function ContactPage() {
       <PageHero
         eyebrow="Contact"
         title="Neem vrijblijvend contact op"
-        intro="Heb je een vraag of wil je kennismaken? Een goed gesprek is de basis van vertrouwen — ik denk graag met je mee."
+        intro="Heb je een vraag of wil je kennismaken? Een goed gesprek is de basis van vertrouwen, ik denk graag met je mee."
       />
 
       {/* Contactkaarten */}
@@ -110,7 +110,7 @@ export default function ContactPage() {
             <Reveal delay={200}>
               <p className="mt-6 text-lg leading-relaxed text-plum-500">
                 Het formulier is de snelste manier om contact op te nemen.
-                Vertel me waar je bent in je zwangerschap en wat je zoekt — ik
+                Vertel me waar je bent in je zwangerschap en wat je zoekt. Ik
                 denk vrijblijvend met je mee.
               </p>
             </Reveal>
